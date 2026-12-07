@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title></title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    </head>
+    <body>
+        <nav>
+            <a href="#form">Form</a>
+            <a href="#table">table</a>
+
+        </nav>
+        <form id="form" action="/register" method="post">
+            <label for="Full_name">Full name</label>
+            <input type="text" name="Full name" id="Full_name" required>
+
+            <label for="email">email</label>
+            <input type="email" name="email" id="email" required>
+
+            <label for="password">password</label>
+            <input type="password" name="password" id="password" minlength="8" required>
+            
+            <label for="age">age</label>
+            <input type="number" name="age" id="age" min="18" max="60" >
+
+            <label for="course0">MAD1</label>
+            <input type="radio" name="course" id="course0" value="MAD1">
+            <label for="course1">MLP</label>
+            <input type="radio" name="course" id="course1" value="MLP">
+
+            <label for="Terms">Terms adn conditions</label>
+            <input type="checkbox" name="Terms and conditions" id="Terms" required>
+            
+            <button type="submit">Register</button>
+        </form>
+
+
+        <section>
+        <table id="table">
+            <thead>
+                <tr>
+                    <th>
+
+                    </th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+
+                    </td>
+                </tr>
+            </tbody>
+            
+
+        </table>
+        </section>
+        <footer>Footer</footer>
+        
+
+    </body>
+</html>
