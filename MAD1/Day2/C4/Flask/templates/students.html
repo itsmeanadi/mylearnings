@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% for student in students %}
+    <p>{{student.id}}</p>
+    <p>{{ student.name | title }}</p>
+    <p>{{student.course}}</p>
+    <p>{{student.marks}}</p>
+    {% if student.marks>=40 %}
+    <p>Results: Pass</p>
+    {%else%}
+    <p>Results: Fail</p>
+    {% endif %}
+{%endfor%}
